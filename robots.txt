@@ -1,4 +1,1 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://sanketrathod.me/sitemap.xml
+Sitemap: https://sanketrathod.dev/sitemap.xml
